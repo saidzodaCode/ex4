@@ -1,0 +1,44 @@
+{
+  "nav": {
+    "projects": "Наши проекты",
+    "houses": "Дома",
+    "mortgage": "Ипотека",
+    "about": "О компании",
+    "contacts": "Контакты"
+  },
+  "projects": {
+    "home": "Home",
+    "izumrud": "Изумрудный Village",
+    "iqclub": "IQ CLUB",
+    "usadbi": "Усадьбы",
+    "hill": "Зимняя горка",
+    "konstantinovka": "Константиновка",
+    "allProjects": "Все проекты"
+  },
+  "houses": {
+    "oneFloor": "Одноэтажные",
+    "twoFloors": "Двухэтажные",
+    "townhouses": "Таунхаусы",
+    "all": "Все дома"
+  },
+  "about": {
+    "team": "Команда",
+    "media": "СМИ о нас",
+    "news": "Новости"
+  },
+  "mortgage": {
+    "loans": "Ипотечные кредиты",
+    "family": "Для семей с детьми",
+    "military": "Военная ипотека",
+    "support": "Господдержка 2023"
+  },
+  "footer": {
+    "main": "Главная",
+    "reviews": "Отзывы",
+    "privacy": "Политика конфиденциальности"
+  },
+  "common": {
+    "callRequest": "Заказать звонок",
+    "language": "Язык"
+  }
+}

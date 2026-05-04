@@ -1,0 +1,45 @@
+{
+  "nav": {
+    "projects": "Our Projects",
+    "houses": "Houses",
+    "mortgage": "Mortgage",
+    "about": "About Us",
+    "contacts": "Contacts"
+  },
+  "projects": {
+    "home": "Home",
+    "izumrud": "Emerald Village",
+    "iqclub": "IQ CLUB",
+    "usadbi": "Manors",
+    "hill": "Winter Hill",
+    "konstantinovka": "Konstantinovka",
+    "allProjects": "All Projects"
+  },
+  "houses": {
+    "oneFloor": "One-story",
+    "twoFloors": "Two-story",
+    "townhouses": "Townhouses",
+    "all": "All Houses"
+  },
+  "about": {
+    "team": "Team",
+    "media": "Media About Us",
+    "news": "News"
+  },
+  "mortgage": {
+    "loans": "Mortgage Loans",
+    "family": "For Families with Children",
+    "military": "Military Mortgage",
+    "support": "State Support 2023"
+  },
+  "footer": {
+    "main": "Home",
+    "reviews": "Reviews",
+    "privacy": "Privacy Policy"
+  },
+  "common": {
+    "callRequest": "Request a Call",
+    "language": "Language"
+    
+  }
+}
